@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title></title>
+   <link rel="stylesheet" href="uranus.css">
+</head>
+<h1>Uranus</h1>
+    
+   <div class="box">
+      <div class="box-text">
+    <h2>What is Uranus?</h2>
+    <p>
+     Uranus is the 7th planet from the Sun and also the 3rd largest planet in the
+     solar system. It has the coldest planetary atmosphere, dropping as low as -224
+     °C (-371 °F). The atmosphere is mostly made out of hydrogen and helium
+     with methane. One rotation takes about 17 hours, while one full orbit
+     around the Sun takes about 84 Earth years.
+    </p>
+  </div>
+   <img src="Uranus.png" alt="Uranus">
+</div>
+
+   <div class="uranus-row">
+       <img src="Uranus.png" alt="Uranus">
+
+    <div class="square">
+
+    <h2>What's so important about Uranus?</h2>
+    <p> 
+     Uranus is important because it is an ice giant. It's the first planet discovered with
+     telescope, which helped us expand the curiosity of the solar system. It has a 97.77 degree tilt
+     which creates a 21 year long seasonal shift. And unlike Jupiter and Saturn that are gas giants,
+     Uranus has a rocky core beneath the fluid of water, methane, and ammonia.
+    </p>
+
+    <h2>Quick Uranus Quiz</h2>
+      <p>What makes Uranus's rotation unusual?</p>
+
+      <button type="button" onclick="checkAnswer(false)">
+      It does not rotate
+      </button>
+
+      <button type="button" onclick="checkAnswer(true)">
+      It rotates on its side
+      </button>
+
+      <p id="quiz-result" aria-live="polite"></p>
+
+    </div>
+  </div>
+
+  <script>
+  function checkAnswer(correct) {
+    const result = document.getElementById("quiz-result");
+
+    if (correct) {
+      result.textContent = "Correct! Uranus rotates on its side.";
+    } else {
+      result.textContent = "Try again!";
+    }
+  }
+   </script>
+
+
+  <div class="squares">
+    <h2>Fun Facts</h2>
+    <li>Uranus spins on it's side, about 98 degrees </li>
+    <li>Its poles can go about 21 Earth years without sunlight </li>
+    <li>Sunlight takes about 2 hours and 40 minutes to reach Uranus </li>
+    <li>Uranus is 4 times wider than Earth </li>
+    <li>Methane gives Uranus its blue/green color </li>
+</body>
+</html>

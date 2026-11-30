@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Earth</title>
+  <link rel="stylesheet" href="earth.css">
+</head>
+
+   <body>
+      <h1>Earth</h1>
+
+      <main class="container">
+    <div class="box">
+      <div class="box-text">
+    <h2>What is Earth?</h2>
+    <p>
+     Earth is the planet we call home. It supports a wide variety of life, including humans, animals,
+     plants, and countless other organisms. Earth is the third planet from the Sun, And fifth largest
+     planet and the only planet that we know of inhabited by living things. Earth is known to have a length of day of 23.9
+     hours.
+   </p>
+     <p>
+     Earth is the only planet not only known to have living things but also have liquid water on the surface. The earth orbits the Sun,
+     and it completes one rotation every 23.9 hours. Although Earth rotates every 24 hours, it takes about 365.25 days
+     to complete one trip around the Sun.
+    </p>
+  </div>
+   <img src="earth.png" alt="Earth">
+</div>
+
+    <div class="earth-row">
+      <div class="earth-image">
+        <img
+          id="spinning-earth"
+          src="earth.png"
+          alt="Planet Earth"
+        >
+
+        <div class="animation-buttons">
+          <button type="button" onclick="startSpin()">
+            Start Spinning
+          </button>
+
+          <button type="button" onclick="stopSpin()">
+            Stop Spinning
+          </button>
+        </div>
+      </div>
+
+      <div class="square">
+        <h2>Why Can Earth Support Life?</h2>
+        <p>
+         Earth has liquid water, an atmosphere, and temperatures
+         that allow living things to survive. If any of these factors were missing or slightly
+         different, our planet could have been like Neptune, which is frozen, or barren like Mercury.
+         Our planet is very unique, it's the only known planet where life exists. It provides all the essential
+         conditions required for their survival and growth. Other planets are either too hot, cold, or just doesn't
+         have air and water. The Earth is a self-sustaining system made up of four interconnected
+         parts, which are, the atmosphere, the hydrosphere, the geosphere, and the biosphere. The constant
+         exchange between living and non-living components maintains a balance that can support life on Earth.
+         Earth is an interesting planet and as life goes on we eventually learn more about this planet.
+        </p>
+      </div>
+    </div>
+  </main>
+
+<script>
+  let angle = 0;
+  let timer = null;
+
+  function startSpin() {
+    if (timer !== null) {
+      return;
+    }
+
+    timer = setInterval(function () {
+      angle += 1;
+
+      document.getElementById("spinning-earth").style.transform =
+        "rotate(" + angle + "deg)";
+    }, 20);
+  }
+
+  function stopSpin() {
+    clearInterval(timer);
+    timer = null;
+  }
+</script>
+
+  <div class="squares">
+    <h2>Fun Facts</h2>
+
+    <li>Earth does not have a perfect sphere</li>
+    <li>Most of Earth's ocean remain unexplored</li>
+    <li>Earth has more trees than stars</li>
+    <li>The moon drifts from Earth by 4 centimeters each year</li>
+    <li>Earth orbits the sun at an average distance of 93 million miles</li>
+    
+  </div>
+</body>
+</html>
+
+</body>
+</html>
+

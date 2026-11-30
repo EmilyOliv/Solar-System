@@ -1,0 +1,83 @@
+body {
+  background-color: black;
+  color:white
+}
+
+h1 {
+  color: white;
+  text-align: center;
+  font-size: 80px;
+}
+
+.box {
+  width: 100%;
+  max-width: 1100px;
+  min-height: 300px;
+  border: 2px solid white;
+  background-color: #1a1a1a;
+  padding: 20px;
+  margin: 20px auto;
+  box-sizing: border-box;
+
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.box-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.box img {
+  width: 300px;
+  max-width: 100%;
+  height: auto;
+}
+
+.mercury-row {
+  width: 100%;
+  max-width: 1100px;
+  margin: 40px auto;
+
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.mercury-row > img {
+  width: 40%;
+  height: auto;
+}
+
+.square {
+  flex: 1;
+  min-width: 0;
+  border: 2px solid white;
+  background-color: #1a1a1a;
+  padding: 30px;
+  box-sizing: border-box;
+}
+
+#facts-button {
+  background-color: #bdbdbd;
+  color: black;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#facts-button:hover {
+  background-color: #eeeeee;
+}
+
+#mercury-facts {
+  color: white;
+  margin-top: 20px;
+}
+
+#mercury-facts li {
+  margin-bottom: 10px;
+}

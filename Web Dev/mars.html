@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mars</title>
+  <link rel="stylesheet" href="mars.css">
+</head>
+
+<body>
+  <h1>Mars</h1>
+
+  <div class="box">
+    <div class="box-text">
+      <h2>Get to know Mars</h2>
+      <p>
+       Mars is the 4th planet from the sun and a cold rocky Planet. It is sometimes called a Red Planet because
+       rusted iron in its soil and dust gives it a reddish hue. It's an important planet due to the fact that
+       scientists are figuring out of there has been ancient life, how the planet has evolved, and test whether it's a safe
+       planet for humans to eventually go to in the future. Mars was found to have been a warmer planet with possible
+       liquid water to have existed in the planet, making it one of the ongoing mission to continues
+       to uncover its history every day.
+      </p>
+    </div>
+
+    <img src="mars.png" alt="Mars">
+  </div>
+
+  <div class="mars-row">
+    <div class="square">
+      <h2>Fun Facts</h2>
+    <li>Mars has two moons called Phobos and Deimos</li>
+    <li>The reason Mars looks reddish is due to oxidization/rusting of iron in the rocks</li>
+    <li>Mars has one of the largest volcano in the solar system, called Olympus Mons</li>
+    <li>Mars has a thin atmosphere made up mostly of carbon dioxide, nitrogen, and argon gases</li>
+    <li>Mars was formed when gravity pulled swirling gas and dust, creating the 4th planet from the Sun</li>
+    </div>
+
+<div class="mars-image">
+  <img
+    id="mars-picture"
+    src="marsSurface.jpg"
+    alt="Mars Surface"
+  >
+
+  <button type="button" onclick="changeMarsImage()">
+    Change Image
+  </button>
+</div>
+
+<script>
+  let showingSurface = true;
+
+  function changeMarsImage() {
+    const image = document.getElementById("mars-picture");
+
+    if (showingSurface) {
+      image.src = "mars.png";
+      image.alt = "Planet Mars";
+    } else {
+      image.src = "marsSurface.jpg";
+      image.alt = "Mars Surface";
+    }
+
+    showingSurface = !showingSurface;
+  }
+</script>
+
+</body>
+</html>
+
+  <div class="squares">
+    <h2>What are rovers and how do they explore Mars?</h2>
+    <p>
+     Rovers are wheeled robotic vehicles designed to drive across the surface of Mars
+     and conduct scientific research. Rovers move between destinations to study the rocks soil,
+     find out if there were signs of water in the past, and also the atmosphere. Thanks to
+     rovers, scientists get to explore Mars much easier. Rovers can manage Mars temperature
+     and can travel over ricks and slopes. Rovers also captures things through cameras, capturing
+     the terrain map and wide view.
+    </p>
+  </div>
+</body>
+</html>

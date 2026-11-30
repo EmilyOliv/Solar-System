@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Earth</title>
+  <link rel="stylesheet" href="saturn.css">
+</head>
+
+   <body>
+      <h1>Saturn</h1>
+
+      <main class="container">
+    <div class="box">
+      <div class="box-text">
+    <h2>What is Saturn?</h2>
+    <p>
+    Saturn is the 6th planet from the Sun and the 2nd largest planet in our solar system.
+    It is a planet mostly made out of hydrogen and helium, and is known for its vast rings
+    system and dozens of moons. It is the only planet in our solar system with an average density
+    lower than water.
+
+   </p>
+     <p>
+    Winds in its upper atmosphere can reach up to 1,800 kn/h, and it completes a full rotation
+    in 10.5 to 10.7 hours. Saturn has the most extensive and complex ring system in the solar
+    system, made of billions of ice and rock particles. Saturn is also known to have over 270
+    confirmed moons, Titan being the largest one.
+    </p>
+  </div>
+   <img src="saturn.webp" alt="saturn">
+</div>
+
+
+  <div class="saturn-row">
+    <img src="saturn.webp" alt="A larger view of Venus">
+
+      <div class="square">
+        <h2>Let's learn more about Saturn</h2>
+        <p>
+         Saturn rotate fast and have strong winds and storms. Because they are so massive, 
+         temperatures and pressures deep within them increase to extraordinary levels. 
+         Hydrogen takes on a liquid metallic form. Unlike on Earth, where winds blow around the poles 
+         in a circular pattern, Saturn’s north polar vortex is shaped like a hexagon! It has persisted 
+         for at least many decade. Saturn's largest moon, Titan, is an ocean world with a dense atmosphere, 
+         abundant complex organic material on its icy surface, and a liquid-water ocean in its interior. 
+         Titan to be surprisingly almost like Earth, with active geological processes and opportunities for 
+         organic material to have mixed with liquid water on the surface in the past.
+        </p>
+      </div>
+
+  <h2>Saturn Ring Quiz</h2>
+
+  <label for="ring-answer">What are Saturn’s rings mostly made of?</label>
+  <select id="ring-answer">
+    <option value="">Select an answer</option>
+    <option value="rock">Rock</option>
+    <option value="ice">Ice</option>
+    <option value="gas">Gas</option>
+  </select>
+
+  <button type="button" onclick="checkRingAnswer()">Check My Answer</button>
+
+  <p id="quiz-result" aria-live="polite"></p>
+</div>
+
+<script>
+  function checkRingAnswer() {
+    const answer = document.getElementById("ring-answer").value;
+    const result = document.getElementById("quiz-result");
+
+    if (answer === "") {
+      result.textContent = "Choose an answer first.";
+    } else if (answer === "ice") {
+      result.textContent = "Correct! Saturn’s rings are mostly made of water ice.";
+    } else {
+      result.textContent = "Wrong";
+    }
+  }
+</script>
+    </div>
+  </main>
+
+  <div class="squares">
+    <h2>Fun Facts</h2>
+
+    <li>Saturn’s rings are made mostly of ice</li>
+    <li>Saturn could float in water in theory</li>
+    <li>Saturn’s winds can reach about 1,100 miles per hour</li>
+    <li>Sunlight takes about 80 minutes to reach Saturn</li>
+    <li>Saturn main ring is thin</li>
+    
+  </div>
+</body>
+</html>
+
+</body>
+</html>

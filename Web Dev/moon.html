@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title></title>
+   <link rel="stylesheet" href="moon.css">
+</head>
+<h1>Moon</h1>
+    
+   <div class="box">
+      <div class="box-text">
+    <h2>What is the Moon?</h2>
+    <p>
+     A moon is an object that orbits a planet or something else that is not a star. We have our own moon,
+     only one, which appears gray and has a rocky surface covered in craters. Our moon reflects sunlight, making it visible in the night sky, and its gravity
+     helps create ocean tides on Earth. Earth's moon may have formed when an object the side of Mars
+     crashed into the planet, the collision sprayed a huge amount of material into orbit around Earth.
+     This material slowly created into one large body, which is now our moon.
+    </p>
+  </div>
+   <img src="moon.png" alt="The Moon">
+</div>
+
+
+   
+    <div class="moon-calculator-row">
+      <img src="moon.png" alt="The Moon">
+
+      <div class="weight-calculator">
+        <h2>What Would You Weight on the Moon?</h2>
+
+        <label for="earthWeight">
+          Your weight on Earth (lbs):
+        </label>
+
+        <input
+          type="number"
+          id="earthWeight"
+          min="0"
+          step="any"
+          placeholder="e.g. 100"
+        >
+
+        <button type="button" onclick="calculateMoonWeight()">
+          Calculate
+        </button>
+
+        <p id="result" aria-live="polite"></p>
+      </div>
+    </div>
+
+
+
+    <div class="square">
+    <h2> Phases of the Moon</h2>
+    <p> 
+     The phases of the moon are caused by the changing positions of the moon, earth, and the sun.
+     As the moon goes around the Earth, we can notice how the moon changes into different shapes in the sky.
+     The different shapes are called the phases of the moon and they change with regular patterns in about 30 days.
+     New Moon is when the moon sits between the Earth and the Sun. Waxing crescent is thin. sliver of light
+     that appears on the right side. The first quarter is half of the moon's visible face which forms a half-moon.
+     Waxing Gibbous is more than half a moon being visible. Full Moon is when earth sits between the Sun and the Moon, allowing
+     the sun to fully illuminate the entire Moon. Waning Gibbous is when an illuminated area begins to shrink. Third quarter is half
+     a moon is illuminated again. and Lastly, Waning crescent is when only a thin silver of light remains on the left side
+     of the moon.
+      </p>
+   </div>  
+
+  <div class="squares">
+    <h2>Fun Facts</h2>
+
+    <li>Moon has a weak gravity, having 1/6 of earth surface gravity, which means you could jump 6 times higher</li>
+    <li>It's a rocky lanscape, having solid surfaces</li>
+    <li>The moon drifts from the Earth 1.5 inches farther than the Earth each year</li>
+    <li>The moon rotates on its axis at the same rate it orbits Earth</li>
+    <li>The moon can affect the Earth's Ocean tides, making it stronger</li>
+  </div>
+</body>
+</html>
+
+
+  <script>
+    function calculateMoonWeight() {
+      const input = document.getElementById("earthWeight");
+      const result = document.getElementById("result");
+      const earthWeight = Number(input.value);
+
+      if (
+        input.value.trim() === "" ||
+        !Number.isFinite(earthWeight) ||
+        earthWeight <= 0
+      ) {
+        result.textContent = "Please enter a weight greater than 0.";
+        return;
+      }
+
+      const moonWeight = earthWeight * 0.165;
+
+      result.textContent =
+        "You would weigh about " + moonWeight.toFixed(2) +
+        " lbs on the Moon!";
+    }
+  </script>
+</body>
+</html>

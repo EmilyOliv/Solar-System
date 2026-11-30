@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>The Solar System</title>
+   <link rel="stylesheet" href="styles.css">
+</head>
+
+
+    <ul class="nav-links">
+      <li><a href="sun.html">Sun</a></li>
+      <li><a href="mercury.html">Mercury</a></li>
+      <li><a href="venus.html">Venus</a></li>
+      <li><a href="earth.html">Earth</a></li>
+      <li><a href="moon.html">Moon</a></li>
+      <li><a href="mars.html">Mars</a></li>
+      <li><a href="jupiter.html">Jupiter</a></li>
+      <li><a href="saturn.html">Saturn</a></li>
+      <li><a href="uranus.html">Uranus</a></li>
+      <li><a href="neptune.html">Neptune</a></li>
+    </ul>
+  </nav>
+
+   <h1>The Solar System</h1>
+
+<div class="box">
+  <div class="box-text">
+    <h2>What is the solar system?</h2>
+    <p>
+      Our Solar System includes the Sun, eight planets, hundreds
+      of moons, and thousands of asteroids and comets. The solar
+      system is a gravitationally bound system consisting of
+      the Sun and everything that orbits it. In this website, you
+      will get to learn more about our Solar system!
+    </p>
+  </div>
+
+  <img src="image.png" alt="The solar system">
+</div>
+
+   <h3>Get to know the planets!</h3>
+
+<div class="space">
+  <div class="planets">
+    <a href="sun.html"><img src="sun.png" width="500"></a>
+    <a href="mercury.html"><img src="mercury.webp" width="70"></a>
+    <a href="venus.html"><img src="venus.png" width="90"></a>
+    <a href="earth.html"><img src="earth.png" width="170"></a>
+    <a href="moon.html"><img src="moon.png" width="30"></a>
+    <a href="mars.html"><img src="mars.png" width="50"></a>
+    <a href="jupiter.html"><img src="jupiter.png" width="250"></a>
+    <a href="saturn.html"><img src="saturn.webp" width="170"></a>
+    <a href="uranus.html"><img src="Uranus.png" width="80"></a>
+    <a href="neptune.html"><img src="neptune.png" width="70"></a>
+  </div>
+</div>
+
+<script>
+    const space = document.querySelector(".space");
+
+    space.addEventListener("mousemove", function (event) {
+      const bounds = space.getBoundingClientRect();
+      const mousePosition =
+        (event.clientX - bounds.left) / bounds.width;
+
+      const extraWidth = space.scrollWidth - space.clientWidth;
+
+      space.scrollLeft = mousePosition * extraWidth;
+    });
+</script>
+
+ <div class="boxs">
+    <h2>Why is the Solar System so important?</h2>
+    <p> 
+      We are a part of the solar system, we live on one of it's planet called
+      the Earth. The solar system provides the energy, stability, and orbital
+      conditions that make life on Earth possible. Due to the solar system 
+      we get light and heat on this planet. It sustains life on Earth,
+      helping with weather patterns and ocean currents. Studying about our neighboring
+      planets also helps us get to understand more on how we managed to live
+      in Earth and how Earth was formed.
+    </p>
+    <h2>Could there be life in other planetary systems?</h2>
+    <p>
+     Scientist belive there is a very high probability that life exist in other
+     planetary systems. It's have been a question that many are still trying to
+     find answers to. We live in a planet that has us humans, animals, plants,
+     and many more living things, that there is no way that we can possibly
+     be the only one living. The basic chemical elements needed for life like
+     Carbon, hydrogen, nitrogen, and oxygen are abundant throughout the universe.
+     It would be both surprising and scary to know whether there other life, but it's
+     something us curious humans want to find out.
+    </p>
+    <img src="" width="300" style="float: right; margin-top: -80px">
+ </div>
+
+
+</body>
+</html>

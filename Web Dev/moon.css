@@ -1,0 +1,115 @@
+ body {
+  background-color: black;
+  color: white;
+}
+
+h1 {
+  color: white;
+  text-align: center;
+  font-size: 80px;
+}
+
+.box {
+  width: 100%;
+  max-width: 1100px;
+  min-height: 300px;
+  border: 2px solid white;
+  background-color: #1a1a1a;
+  color: white;
+  padding: 20px;
+  margin: 20px auto;
+  box-sizing: border-box;
+
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.box-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.box > img {
+  width: 250px;
+  max-width: 35%;
+  height: auto;
+  display: block;
+}
+
+.square {
+  max-width: 1100px;
+  margin: 30px auto 20px;
+  padding: 25px;
+  box-sizing: border-box;
+  border: 2px solid white;
+  background-color: #1a1a1a;
+}
+
+.squares {
+  max-width: 1100px;
+  margin: 0 auto 30px;
+  padding: 25px;
+  box-sizing: border-box;
+  border: 2px solid white;
+  background-color: #1a1a1a;
+}
+
+.moon-calculator-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  max-width: 1100px;
+  margin: 30px auto;
+}
+
+.moon-calculator-row > img {
+  width: 45%;
+  max-width: 500px;
+  height: auto;
+}
+
+.weight-calculator {
+  flex: 1;
+  min-width: 0;
+  padding: 25px;
+  border: 2px solid white;
+  background-color: #1a1a1a;
+  color: white;
+  box-sizing: border-box;
+}
+
+.weight-calculator input {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 15px 0;
+  padding: 10px;
+  font-size: 16px;
+}
+
+.weight-calculator button {
+  padding: 12px 20px;
+  background-color: #444;
+  color: white;
+  border: 1px solid white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.weight-calculator button:hover {
+  background-color: #666;
+}
+.weight-calculator input {
+  background-color: white;
+  color: black;
+}
+
+.square {
+  width: 100%;
+  max-width: 1100px;
+  height: auto;
+  padding: 25px;
+  margin: 30px auto;
+}

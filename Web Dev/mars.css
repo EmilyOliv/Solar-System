@@ -1,0 +1,97 @@
+body {
+  background-color: black;
+}
+
+h1 {
+  color: white;
+  text-align: center;
+  font-size: 80px;
+}
+
+.box {
+  width: 100%;
+  max-width: 1300px;
+  min-height: 300px;
+  border: 2px solid white;
+  background-color: #1a1a1a;
+  color: white;
+  padding: 20px;
+  margin: 20px auto;
+  box-sizing: border-box;
+
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.box-text {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.box img {
+  width: 260px;
+  max-width: 35%;
+  height: auto;
+}
+
+.mars-row {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  max-width: 1300px;
+  margin: 30px auto;
+}
+
+.square {
+  flex: 1;
+  min-width: 0;
+  min-height: 300px;
+  border: 2px solid white;
+  background-color: #1a1a1a;
+  color: white;
+  padding: 30px;
+  box-sizing: border-box;
+  overflow-wrap: anywhere;
+}
+
+.mars-image {
+  width: 290px;
+  max-width: 30%;
+  flex-shrink: 0;
+}
+
+.mars-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.squares {
+  width: 430px;
+  max-width: 100%;
+  min-height: 300px;
+  border: 2px solid white;
+  background-color: #1a1a1a;
+  color: white;
+  padding: 20px;
+  margin: 30px 0 30px auto;
+  box-sizing: border-box;
+}
+
+.mars-image button {
+  display: block;
+  margin: 15px auto 0;
+  padding: 12px 20px;
+  background-color: #a33b24;
+  color: white;
+  border: 1px solid white;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.mars-image button:hover {
+  background-color: #7d2c1a;
+}

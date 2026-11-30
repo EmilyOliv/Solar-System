@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title></title>
+   <link rel="stylesheet" href="venus.css">
+</head>
+<h1>Venus</h1>
+
+   <div class="box">
+      <div class="box-text">
+    <h2>Venus</h2>
+    <p>
+      Venus is the second planet from the Sun and Earth is the closest to the planet.
+      Venus is a rocky terrestrial planet and has a very similar size, mass, and bulk
+      composition of the planet Earth. Venus is the brightest object in the night sky after the Moon
+      and the Sun. Venus is just 67 million miles away from the Sun than the Earth. It only takes the 
+      planet to rotate to the sun 225 earth days. The crazy thing is that it takes Venus 117 earth days
+      from sunrise to sunset due to it spinning backwards.
+    </p>
+  </div>
+    <img src="venus.png" alt="Venus">
+  </div>
+
+  <div class="venus-row">
+    <img src="venus.png" alt="A larger view of Venus">
+
+    <div class="square">
+      <h2>Get to know Venus more</h2>
+    <p> 
+     Venus is like a sibling to earth, they are almost the same size and it's actually a very
+     active planet. It has mountains and volcanoes. The only unusual stuff about Venus is that
+     it rotates the opposite direction of Earth and most planets. Since it's close to the Sun
+     a year goes by pretty fast. Venus is known to be the hottest planet in our Solar system,
+     which is due to the fact that it traps heat. Venus also has volcanoes which are very cool.
+
+           <h2>Fun Facts</h2>
+    <li>Venus orbits the Sun from an average distance of 67 million miles</li>
+    <li>Venus is one of only two planets in our solar system that doesn't have a moon</li>
+    <li>Venus has no rings</li>
+    <li>Venus is the hottest planet in our solar system, with surface temperatures about 872 degrees Fahrenheit</li>
+    <li>The atmosphere is mostly carbon dioxide, the same gas drives the greenhouse effect on both Venus and Earth </li>
+    </div>
+
+    </p>
+   </div>  
+  </div>
+
+
+  <div class="squares">
+  <h2>Venus Year Calculator</h2>
+  <p>One year on Venus lasts about 225 Earth days.</p>
+
+  <form id="venus-calculator">
+    <label for="venus-years">How many Venus years?</label>
+    <input type="number" id="venus-years" min="0" step="any" required>
+    <button type="submit">Convert to Earth Days</button>
+  </form>
+
+  <p id="venus-result" aria-live="polite"></p>
+</div>
+
+<script>
+  const venusCalculator = document.getElementById("venus-calculator");
+
+  venusCalculator.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    const venusYears = document.getElementById("venus-years").valueAsNumber;
+    const earthDays = venusYears * 225;
+
+    document.getElementById("venus-result").textContent =
+      `That is about ${earthDays.toLocaleString()} Earth days`;
+  });
+</script>
+
+  <div class="squares">
+    <h2>What is Venus?</h2>
+
+    <iframe
+      src="https://www.youtube.com/embed/BvXa1n9fjow"
+      title="Learn about Venus"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+
+    </iframe>
+
+</div>
+</body>
+</html>
